@@ -1,0 +1,15 @@
+{
+ "name": "Quản lý công việc",
+ "short_name": "Công việc",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#F3F6FD",
+ "theme_color": "#0F2F9E",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
